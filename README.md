@@ -135,7 +135,7 @@ If you prefer your own binaries, pass `--fastboot PATH` and `--lpmake PATH`.
 ## Quick start
 
 ```bash
-git clone https://github.com/hurmichov/arb-ripper-zuma.git
+git clone https://github.com/CoolerWithHeat/arb-ripper-zuma.git
 cd arb-ripper-zuma
 python3 -m venv .venv
 source .venv/bin/activate
